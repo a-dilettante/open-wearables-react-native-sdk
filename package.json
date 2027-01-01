@@ -1,6 +1,6 @@
 {
   "name": "open-wearables",
-  "version": "0.2.0-circle.5",
+  "version": "0.2.0-circle.6",
   "description": "OpenWearables React Native SDK",
   "main": "build/index.js",
   "types": "build/index.d.ts",
